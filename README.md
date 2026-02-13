@@ -3,6 +3,8 @@
 
  This is a proposal prototype to streamline academic quality assurance through a multi-stage assessment moderation process. Guides module leaders, peer reviewers, internal moderators, and external examiners through assessment brief creation, peer review, sample selection, internal moderation, and external examination. Features role-based workflows, real-time collaboration tracking, sign-off mechanisms, and email notifications at key hand-off points.
 
+**The prototype has be Vibe Coded with Figma make and Github Copilot**
+
 ## 📹 Video Walkthrough
 
 **[▶️ Watch the SOL Moderation Workflow Video](https://solent.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a59a40fb-aa6b-44bc-bd65-b3c900f10d16)**
