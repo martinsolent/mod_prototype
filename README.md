@@ -6,6 +6,8 @@ It was first vibe coded with Figma Make and GitHub Copilot, then reworked into o
 
 [Link to the (static) prototype](https://martinsolent.github.io/mod_prototype/)
 
+[About this prototype, with the overview video](https://martinsolent.github.io/mod_prototype/about.html)
+
 ![Programme moderation dashboard](docs/images/dashboard.png)
 
 ## Contents
