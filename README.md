@@ -323,6 +323,4 @@ Countersigning, releasing and acknowledging are done by the parent institution's
 
 ## Running the code
 
-Run `npm i`, then `npm run dev`.
-
-The styling is a compiled Tailwind file (`src/index.css`), so a class that is not already in it will have no effect.
+The prototype is a self-contained static page. Open `index.html` in a browser, or use the GitHub Pages link above.
